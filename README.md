@@ -50,3 +50,7 @@ All queries are in [`swiggy_analysis.sql`](swiggy_analysis.sql). Key results are
 - Cuisine values are stored as combined strings, so `Ice Cream,Desserts` and `Desserts,Ice Cream` count as separate entries.
 - About 59% of listings have no rating yet, so rating-based findings cover only the rated restaurants.
 - Minimum-count filters (such as 50+ rated restaurants) stop locations with very few listings from topping the rankings.
+
+## 👤 Author
+
+Shamini S
